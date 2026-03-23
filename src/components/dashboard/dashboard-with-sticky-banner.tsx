@@ -7,6 +7,7 @@ import { DashboardDecisionBanner } from '@/components/dashboard/dashboard-decisi
 import { DashboardSection } from '@/components/dashboard/dashboard-section';
 import { DauLineChart } from '@/components/dashboard/dau-line-chart';
 import { KpiStatCard } from '@/components/dashboard/kpi-stat-card';
+import { SimulationPanel } from '@/components/dashboard/simulation-panel';
 import type { DashboardKpiTile } from '@/lib/dashboard-page-model';
 import type { DashboardDecisionSummary } from '@/lib/dashboard-decision-summary';
 import type { DauSeriesPoint, ScenarioKPIResult } from '@/lib/scenario-generator';
@@ -113,6 +114,10 @@ export function DashboardWithStickyBanner({
               ))}
             </div>
           </DashboardSection>
+        </FadeInSection>
+
+        <FadeInSection className="mt-12">
+          <SimulationPanel scenario={scenario} kpis={kpis} />
         </FadeInSection>
 
         <FadeInSection className="mt-12">
