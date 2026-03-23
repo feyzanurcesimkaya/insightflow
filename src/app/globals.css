@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes analysis-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer utilities {
+  .analysis-fade-in {
+    animation: analysis-fade-in 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+}
